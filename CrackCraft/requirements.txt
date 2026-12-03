@@ -1,0 +1,5 @@
+dominate==2.9.1
+numpy>=1.24,<3
+scipy>=1.13.0
+scikit-learn>=1.5.0
+PyYAML>=6.0

@@ -1,0 +1,6 @@
+materials:
+  concrete: {k: 8, ck: 4}
+  asphalt: {k: 8, ck: 4}
+  masonry: {k: 3, ck: 3}
+  rock: {k: 10, ck: 5}
+  steel: {k: 10, ck: 8}
